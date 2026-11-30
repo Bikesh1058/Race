@@ -12,11 +12,13 @@ node_modules/
 dist/
 build/
 out/
+realistic-racing-game/dist/
 
 # ================================
-# Vite
+# Vite & Bundler cache
 # ================================
 .vite/
+realistic-racing-game/.vite/
 
 # ================================
 # TypeScript
@@ -29,8 +31,6 @@ out/
 .env
 .env.local
 .env.*.local
-
-# Keep example environment files
 !.env.example
 
 # ================================
@@ -43,12 +43,6 @@ yarn-debug.log*
 pnpm-debug.log*
 
 # ================================
-# Coverage
-# ================================
-coverage/
-.nyc_output/
-
-# ================================
 # IDE / Editors
 # ================================
 .vscode/*
@@ -56,12 +50,11 @@ coverage/
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
-
 .idea/
 *.iml
 
 # ================================
-# Operating system
+# Operating System
 # ================================
 .DS_Store
 .DS_Store?
@@ -69,7 +62,7 @@ Thumbs.db
 desktop.ini
 
 # ================================
-# Temporary files
+# Temporary & Cache files
 # ================================
 .tmp/
 .temp/
@@ -78,12 +71,8 @@ desktop.ini
 *.temp
 
 # ================================
-# Testing
+# Backend Data & Storage
 # ================================
-playwright-report/
-test-results/
-
-# ================================
-# Local development
-# ================================
-.local/
+server/data/
+*.sqlite
+*.db
